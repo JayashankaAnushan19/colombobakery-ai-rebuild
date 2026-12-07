@@ -1,0 +1,849 @@
+body{
+/*font-family: "Guardian Egyptian Web","Guardian Text Egyptian Web",Georgia,serif;*/
+width:100%;
+font-family: "Kabel Book", "Koblenz Serial Light";
+src: url(../fonts/Koblenz-Serial-Light-Regular.ttf);
+font-family: 'Palatino Linotype', 'Book Antiqua', Palatino, serif;
+}
+
+.body-wrapper {
+     width: auto;
+     margin: 0 auto;
+}
+
+.articles a {
+    color: #f4c33a;
+    color: #000000;
+    font-size: 16px;
+}
+
+a, hover a {
+    color: #2d0101;
+}
+
+.sppb-addon-title{
+color: #2d0101;
+color: #f68b1e;
+/*font-family: Garamond;
+font-weight: bold;*/
+font-style:italic;
+font-size: 2em;
+}
+
+.center {
+    display: block;
+    margin: auto;
+    vertical-align: middle;
+}
+
+#sp-header1 {
+/*    background-color: #2d0101;*/
+    background: rgba(0,0,0,.2);
+    left: 0px;
+    padding-left: 0px;
+    width:100%;
+}
+
+h1, h2, h3, h4, h5
+{
+font-family: "Kabel Book", "Koblenz Serial Light";
+src: url(../fonts/Koblenz-Serial-Light-Regular.ttf);
+color: #176811;
+  color: #003471;
+}
+
+.nav {
+    float:right;
+    margin-right: 30px;
+    font-family: "Myriad Set Pro", "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+
+.nav-pills>li.active>a, .nav-pills>li.active>a:focus, .nav-pills>li.active>a:hover {
+    color: #fff;
+    font-family: "Myriad Set Pro", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    background-color: #df041a;
+}
+
+.banner_text {
+   color: black;
+   -webkit-text-fill-color: white; /* Will override color (regardless of order) */
+   -webkit-text-stroke-width: 1px;
+   -webkit-text-stroke-color: black;
+}
+
+.banner_bot {
+/*   border-bottom: 1px solid rgb(235, 232, 232);*/
+	-webkit-box-shadow: 3px 3px 5px 6px #ccc;  /* Safari 3-4, iOS 4.0.2 - 4.2, Android 2.3+ */
+	-moz-box-shadow:    3px 3px 5px 6px #ccc;  /* Firefox 3.5 - 3.6 */
+	box-shadow:         3px 3px 5px 6px #ccc;  /* Opera 10.5, IE 9, Firefox 4+, Chrome 6+, iOS 5 */
+/*	position: relative;
+	z-index:0;*/
+}
+
+.main_menu
+{
+	display:block;
+	position:absolute;
+	z-index: 9;
+/*	height:150px;*/
+/*	right:10px;*/
+    color:#fff;
+/*	margin:auto;*/
+}
+
+.slides
+{
+position:relative;
+z-index: -2;
+height: 395px;
+	-webkit-text-fill-color: white; /* Will override color (regardless of order) */
+	-webkit-text-stroke-width: 1px;
+	-webkit-text-stroke-color: black;
+}
+
+.slider
+{
+display:block;
+position:absolute;
+z-index: -2;
+height: 600px;
+	-webkit-text-fill-color: white; /* Will override color (regardless of order) */
+width:100%;
+/*	-webkit-text-stroke-width: 1px;
+	-webkit-text-stroke-color: black;*/
+	font-style:italic;
+}
+
+
+.sp-posttitle
+{
+/*font-size: 42px;*/
+}
+
+#offcanvas-toggler >i {
+    color: #ffffff;
+}
+
+.logo{
+float: left;
+margin:5px;
+}
+
+.section_white{
+text-align: justify;
+font-size: auto;
+color: #000;
+font-family: Gabriola, 'Pristina';
+line-height: 1.5;
+background: rgba(255,255,255, 0.0)
+}
+
+.section_white h1{
+color: #000;
+font-family: Gabriola, 'Pristina';
+}
+
+.section_black{
+text-align: justify;
+font-size: auto;
+color: #fff;
+font-family: Gabriola, 'Pristina';
+line-height: 1.5;
+background: rgba(0,0,0, 0.5)
+}
+
+.section_black h1{
+color: #fff;
+font-family: Gabriola, 'Pristina';
+}
+
+.sppb-tab-content > .active {
+    display: block;
+    border-right: 1px solid #dddddd;
+    border-bottom: 1px solid #dddddd;
+    border-left: 1px solid #dddddd;
+    color: #f4c33a;
+}
+
+.sppb-nav-tabs > li > a 
+{
+	background:rgba(244, 195, 58, 1);
+}
+
+.skill-circle-item {
+font-size: 20px;
+}
+
+.sppb-btn-success.sppb-btn-3d {
+    border-bottom-color: #52a352;
+}
+
+.sppb-btn-success {
+    color: #ffffff;
+    background-color: #5cb85c;
+    border-color: #4cae4c;
+}
+
+.zen-skills-container p {
+    color: #fff;
+}
+
+.footer_pages ul li a {
+    display: block;
+    color: #fff;
+    text-decoration: none;
+    list-style: none;
+}
+
+.footer_pages ul {
+    color: #ffffff;
+    font-family: 'Roboto', sans-serif;
+    font-size: 14px;
+    text-align: left;
+    font-weight: 400;
+    line-height: 30px;
+}
+.footer_pages ul li {
+    list-style: none;
+    display: inline;
+}
+
+.social_logo_set li {
+    display: inline-block !important;
+}
+
+ul.social-icons >li a {
+    color: #fff;
+}
+
+.speasyimagegallery-album > div img {
+    width: 100%;
+/*width: 250px;*/
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    text-align: center;
+}
+
+.img_shadow
+{
+	width: auto;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    text-align: center;
+    padding:10px;
+}
+
+.img_shadow_prod_cat
+{
+	width: auto;
+    background: #f9f7ee;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    text-align: center;
+    padding:10px;
+    color:#f68b1e;
+}
+
+.img_shadow_prod
+{
+	width: auto;
+    background: #fff;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    text-align: center;
+    padding:10px;
+    color:#f68b1e;
+}
+
+.img_shadow_prod a
+{
+    color:#f68b1e;
+}
+
+.zoom
+{   padding: 0px;
+    transition: transform .2s; /* Animation */
+    width:  100%;
+    height: 200px;
+    margin: auto;
+}
+
+.zoom:hover {
+  position: relative;
+   z-index: 1;
+  -ms-transform: scale(2.5); /* IE 9 */
+  -webkit-transform: scale(2.5); /* Safari 3-8 */
+  transform: scale(2.5);
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+  border:1px solid #fefefe;
+}
+td .img_shadow
+{
+border:none;
+}
+
+.sp-module ul >li {
+    display: inline-block;
+    list-style: none;
+    padding: 0px 10px;
+    color:#fff;
+}
+
+.sp-module ul >li a{
+    color:#fff;
+}
+
+.sp-module ul >li >a:before {
+    content: none;
+}
+
+#sp-header {
+    height: auto;
+}
+
+td
+{
+padding:5px;
+}
+
+.col-sm-6 articlex
+{
+/*width: auto;*/
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    text-align: justify;
+    padding:10px;
+    margin-left:10px;
+}
+
+.entry-header h2, .entry-header h2 a {
+    color: #2d0101;
+    color: #176811;
+ /*   color: #0b9701;*/
+}
+
+.sp-contact-info li
+{
+font-size:110%;
+}
+
+.sp-megamenu-parent >li >a {
+    display: inline-block;
+    /*background: #df041a;*/
+    padding: 0 15px;
+    margin-top:30px;
+    line-height: 30px;
+    font-size: 14px;
+    font-family: "Myriad Pro", Myriad, "Liberation Sans", "Nimbus Sans L", "Helvetica Neue", Helvetica, Arial, sans-serif;
+   /*text-transform: uppercase;*/
+    letter-spacing: 1px;
+    color: #fff;
+}
+
+.sp-megamenu-parent >li.active>a, .sp-megamenu-parent >li:hover>a {
+    color: #eb4947;
+    background: #ffffff;
+    line-height: 30px;
+    border-radius: 4px;
+}
+
+.sp-megamenu-parent .sp-dropdown li.sp-menu-item >a:hover {
+    background: #891a1c;
+    background: #ffffff;
+	color: #2d0101;
+}
+
+.sp-megamenu-parent .sp-dropdown li.sp-menu-item.active>a {
+    color: #ffffff;
+}
+
+.sp-megamenu-parent .sp-dropdown .sp-dropdown-inner {
+    background: #0d2d62;
+/*    background: #ffffff;*/
+    box-shadow: 0 3px 5px 0 rgba(0,0,0,0.2);
+    padding: 10px;
+	color: #ffffff;
+	background: -webkit-linear-gradient(#064f88, #0d2d62, #064f88); /* For Safari 5.1 to 6.0 */
+	background: -o-linear-gradient(#064f88, #0d2d62, #064f88); /* For Opera 11.1 to 12.0 */
+	background: -moz-linear-gradient(#064f88, #0d2d62, #064f88); /* For Firefox 3.6 to 15 */
+	background: linear-gradient(#064f88, #0d2d62, #064f88); /* Standard syntax */
+	background: red; /* For browsers that do not support gradients */
+	background: -webkit-linear-gradient(rgba(6,79,136,.7), rgba(13,45,98,.7), rgba(6,79,136,.7)); /* For Safari 5.1 to 6.0 */
+	background: -o-linear-gradient(rgba(6,79,136,.7), rgba(13,45,98,.7), rgba(6,79,136,.7)); /* For Opera 11.1 to 12.0 */
+	background: -moz-linear-gradient(rgba(6,79,136,.7), rgba(13,45,98,.7), rgba(6,79,136,.7)); /* For Firefox 3.6 to 15 */
+	background: linear-gradient(rgba(6,79,136,.7), rgba(13,45,98,.7), rgba(6,79,136,.7)); /* Standard syntax */
+/*    border-color: #2d0101;*/
+}
+
+.sp-megamenu-parent .sp-dropdown li.sp-menu-item >a {
+    color: #ffffff;
+	border-top:: 1px solid #fff;
+}
+
+
+.gradient
+{
+    background: #176811;
+    box-shadow: 0 3px 5px 0 rgba(0,0,0,0.2);
+ 	color: #ffffff;
+	background: red; /* For browsers that do not support gradients */
+	background: -webkit-linear-gradient(#2eb025, #176811, #2eb025); /* For Safari 5.1 to 6.0 */
+	background: -o-linear-gradient(#2eb025, #176811, #2eb025); /* For Opera 11.1 to 12.0 */
+	background: -moz-linear-gradient(#2eb025, #176811, #2eb025); /* For Firefox 3.6 to 15 */
+	background: linear-gradient(#2eb025, #176811, #2eb025); /* Standard syntax */
+	background: red; /* For browsers that do not support gradients */
+	background: -webkit-linear-gradient(rgba(46,176,37,1), rgba(23,104,17,1), rgba(46,176,37,1)); /* For Safari 5.1 to 6.0 */
+	background: -o-linear-gradient(rgba(46,176,37,1), rgba(23,104,17,1), rgba(46,176,37,1)); /* For Opera 11.1 to 12.0 */
+	background: -moz-linear-gradient(rgba(46,176,37,1), rgba(23,104,17,1), rgba(46,176,37,1)); /* For Firefox 3.6 to 15 */
+	background: linear-gradient(rgba(46,176,37,1), rgba(23,104,17,1), rgba(46,176,37,1)); /* Standard syntax */
+    border-color: #2d0101;
+}
+
+.gradient
+{
+}
+
+.sppb-btn-primary.sppb-btn-3d {
+    border-bottom-color: #520a0b;
+}
+
+.sp-contact-phone a:hover, .sp-contact-email a:hover {
+    color: #ffffff;
+}
+
+.sp-megamenu-parent .sp-dropdown li.sp-menu-item.active>a:hover {
+    color: #000;
+}
+
+.pagination>.active>a, .pagination>.active>span {
+    background: #176811;
+    box-shadow: 0 3px 5px 0 rgba(0,0,0,0.2);
+ 	color: #ffffff;
+	background: red; /* For browsers that do not support gradients */
+	background: -webkit-linear-gradient(#2eb025, #176811, #2eb025); /* For Safari 5.1 to 6.0 */
+	background: -o-linear-gradient(#2eb025, #176811, #2eb025); /* For Opera 11.1 to 12.0 */
+	background: -moz-linear-gradient(#2eb025, #176811, #2eb025); /* For Firefox 3.6 to 15 */
+	background: linear-gradient(#2eb025, #176811, #2eb025); /* Standard syntax */
+	background: red; /* For browsers that do not support gradients */
+	background: -webkit-linear-gradient(rgba(46,176,37,1), rgba(23,104,17,1), rgba(46,176,37,1)); /* For Safari 5.1 to 6.0 */
+	background: -o-linear-gradient(rgba(46,176,37,1), rgba(23,104,17,1), rgba(46,176,37,1)); /* For Opera 11.1 to 12.0 */
+	background: -moz-linear-gradient(rgba(46,176,37,1), rgba(23,104,17,1), rgba(46,176,37,1)); /* For Firefox 3.6 to 15 */
+	background: linear-gradient(rgba(46,176,37,1), rgba(23,104,17,1), rgba(46,176,37,1)); /* Standard syntax */
+    border-color: #2d0101;
+}
+
+.sppb-btn-primary.sppb-btn-3d:hover, .sppb-btn-primary.sppb-btn-3d:focus, .sppb-btn-primary.sppb-btn-3d:active, .sppb-btn-primary.sppb-btn-3d.active, .open > .dropdown-toggle.sppb-btn-primary.sppb-btn-3d
+{
+    background: #fff;
+    color: #2d0101;
+    border-color: #2d0101;
+}
+
+.speasyimagegallery-gallery-item > div {
+    position: relative;
+    border: 1px solid #2d0101;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    padding: 2px;
+}
+
+.speasyimagegallery-album > div > a {
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}
+
+.arrow
+{
+    content: "\f13a";
+}
+
+#sp-footer {
+    background: #33be29;
+    background: #0b4407;
+    background: #2eb025;
+}
+
+.bottom {
+    background: #33be29;
+    background: #0b4407;
+    background: #176811;
+    box-shadow: 0 3px 5px 0 rgba(0,0,0,0.2);
+ 	color: #ffffff;
+	background: red; /* For browsers that do not support gradients */
+	background: -webkit-linear-gradient(#2eb025, #176811, #2eb025); /* For Safari 5.1 to 6.0 */
+	background: -o-linear-gradient(#2eb025, #176811, #2eb025); /* For Opera 11.1 to 12.0 */
+	background: -moz-linear-gradient(#2eb025, #176811, #2eb025); /* For Firefox 3.6 to 15 */
+	background: linear-gradient(#2eb025, #176811, #2eb025); /* Standard syntax */
+	background: red; /* For browsers that do not support gradients */
+	background: -webkit-linear-gradient(rgba(46,176,37,1), rgba(23,104,17,1), rgba(46,176,37,1)); /* For Safari 5.1 to 6.0 */
+	background: -o-linear-gradient(rgba(46,176,37,1), rgba(23,104,17,1), rgba(46,176,37,1)); /* For Opera 11.1 to 12.0 */
+	background: -moz-linear-gradient(rgba(46,176,37,1), rgba(23,104,17,1), rgba(46,176,37,1)); /* For Firefox 3.6 to 15 */
+	background: linear-gradient(rgba(46,176,37,1), rgba(23,104,17,1), rgba(46,176,37,1)); /* Standard syntax */
+    border-color: #2d0101;
+}
+
+.article-info >dt, .article-info >dd {
+    text-transform: none;
+}
+
+.bottom_links a
+{
+color:#fff;
+}
+
+#sp-bottom {
+    padding: 0px 0px;
+}
+
+.justify
+{
+text-align:justify;
+padding:5px;
+}
+
+.offcanvas-menu
+{
+background: #064f88;
+}
+
+#gradient-grey
+{
+    background: #ededed;
+    box-shadow: 0 3px 5px 0 rgba(0,0,0,0.2);
+ 	color: #000000;
+	background: red; /* For browsers that do not support gradients */
+	background: -webkit-linear-gradient(#f4f4f4, #ededed, #f4f4f4); /* For Safari 5.1 to 6.0 */
+	background: -o-linear-gradient(#f4f4f4, #ededed, #f4f4f4); /* For Opera 11.1 to 12.0 */
+	background: -moz-linear-gradient(#f4f4f4, #ededed, #f4f4f4); /* For Firefox 3.6 to 15 */
+	background: linear-gradient(#f4f4f4, #ededed, #f4f4f4); /* Standard syntax */
+	background: red; /* For browsers that do not support gradients */
+	background: -webkit-linear-gradient(rgba(244,244,244,1), rgba(237,237,237,1), rgba(244,244,244,1)); /* For Safari 5.1 to 6.0 */
+	background: -o-linear-gradient(rgba(244,244,244,1), rgba(237,237,237,1), rgba(244,244,244,1)); /* For Opera 11.1 to 12.0 */
+	background: -moz-linear-gradient(rgba(244,244,244,1), rgba(237,237,237,1), rgba(244,244,244,1)); /* For Firefox 3.6 to 15 */
+	background: linear-gradient(rgba(244,244,244,1), rgba(237,237,237,1), rgba(244,244,244,1)); /* Standard syntax */
+    border-color: #2d0101;
+}
+
+.img_desc
+{
+	display:block;
+    background: rgba(0,0,0,0.7)
+	position:absolute;
+	z-index: 9;
+	top:100px;
+	left:10px;
+    /*color:#fffccc;*/
+/*	margin:auto;*/
+}
+
+.justify
+{
+text-align:justify;
+padding:5px;
+}
+
+.gradient
+{
+    background: #176811;
+    box-shadow: 0 3px 5px 0 rgba(0,0,0,0.2);
+ 	color: #ffffff;
+	background: red; /* For browsers that do not support gradients */
+	background: -webkit-linear-gradient(#2eb025, #176811, #2eb025); /* For Safari 5.1 to 6.0 */
+	background: -o-linear-gradient(#2eb025, #176811, #2eb025); /* For Opera 11.1 to 12.0 */
+	background: -moz-linear-gradient(#2eb025, #176811, #2eb025); /* For Firefox 3.6 to 15 */
+	background: linear-gradient(#2eb025, #176811, #2eb025); /* Standard syntax */
+	background: red; /* For browsers that do not support gradients */
+	background: -webkit-linear-gradient(rgba(46,176,37,1), rgba(23,104,17,1), rgba(46,176,37,1)); /* For Safari 5.1 to 6.0 */
+	background: -o-linear-gradient(rgba(46,176,37,1), rgba(23,104,17,1), rgba(46,176,37,1)); /* For Opera 11.1 to 12.0 */
+	background: -moz-linear-gradient(rgba(46,176,37,1), rgba(23,104,17,1), rgba(46,176,37,1)); /* For Firefox 3.6 to 15 */
+	background: linear-gradient(rgba(46,176,37,1), rgba(23,104,17,1), rgba(46,176,37,1)); /* Standard syntax */
+    border-color: #2d0101;
+}
+
+.offcanvas-menu
+{
+/*background: #260659;*/
+color:#fff;
+}
+
+.offcanvas-menu .offcanvas-inner .sp-module ul >li >a{
+    color:#fff;
+}
+
+.offcanvas-menu .offcanvas-inner .sp-module ul >li >a:hover{
+    color:#000;
+}
+
+#offcanvas-toggler >i {
+    color: #fff;
+/*    color: #260659;*/
+}
+
+#gradient-grey
+{
+    background: #ededed;
+    box-shadow: 0 3px 5px 0 rgba(0,0,0,0.2);
+ 	color: #000000;
+	background: red; /* For browsers that do not support gradients */
+	background: -webkit-linear-gradient(#f4f4f4, #ededed, #f4f4f4); /* For Safari 5.1 to 6.0 */
+	background: -o-linear-gradient(#f4f4f4, #ededed, #f4f4f4); /* For Opera 11.1 to 12.0 */
+	background: -moz-linear-gradient(#f4f4f4, #ededed, #f4f4f4); /* For Firefox 3.6 to 15 */
+	background: linear-gradient(#f4f4f4, #ededed, #f4f4f4); /* Standard syntax */
+	background: red; /* For browsers that do not support gradients */
+	background: -webkit-linear-gradient(rgba(244,244,244,1), rgba(237,237,237,1), rgba(244,244,244,1)); /* For Safari 5.1 to 6.0 */
+	background: -o-linear-gradient(rgba(244,244,244,1), rgba(237,237,237,1), rgba(244,244,244,1)); /* For Opera 11.1 to 12.0 */
+	background: -moz-linear-gradient(rgba(244,244,244,1), rgba(237,237,237,1), rgba(244,244,244,1)); /* For Firefox 3.6 to 15 */
+	background: linear-gradient(rgba(244,244,244,1), rgba(237,237,237,1), rgba(244,244,244,1)); /* Standard syntax */
+    border-color: #2d0101;
+}
+
+article.item {
+    border:1px solid #f5f5f5;
+    padding:10px;
+}
+
+.sp-corporex-layout .sp-slider-content
+{
+background-color: rgba(0,0,0,0.4);
+font-size: 18px;
+}
+
+#sp-right .sp-module
+{
+border: solid 1px #f5f5f5;
+padding:10px 10px 10px 10px;
+}
+
+.sp-module .sp-module-title
+{
+background: #260659;
+color: #fff;
+text-transform: none;
+padding:10px;
+margin: -10px -10px 0px -10px;
+font-size: 16px;
+}
+
+.newsflash-title-news
+{
+font-size:14px;
+text-align:left;
+border-bottom:1px solid #f5f5f5;
+content: '\f19d';
+  font-family: 'FontAwesome';
+}
+
+h4 .newsflash-title:before {
+  content: '\f19d';
+  font-family: 'FontAwesome';
+  float: left;
+/*  margin-left: 1.5em;*/
+  margin: 0px 5px;
+  /*color: #0074D9;*/
+}
+.entry-header h2 a, .entry-header h2
+{
+background: #260659;
+color:#fff;
+display:block;
+padding: 10px;
+margin: -20px -10px 0px -10px;
+}
+
+.category-module li:before {
+  content: '\f19d';
+  font-family: 'FontAwesome';
+  float: left;
+/*  margin-left: 1.5em;*/
+  margin: 0px 5px;
+  /*color: #0074D9;*/
+}
+
+.top-bar
+{
+padding:0px 0px;
+}
+
+article.item {
+    border: 0px solid #f5f5f5;
+    padding: 10px;
+}
+
+.btn-default {
+    color: #fff;
+    background-color: #b80924;
+    border-color: #ccc;
+}
+
+#sp-footer
+{
+    background: #024826;
+}
+
+.search
+{
+float:right;
+}
+
+.sp-megamenu-parent .sp-dropdown li.sp-menu-item.active>a {
+    background: #3d449a;
+   color:#fff;
+   /*display:block;*/
+}
+
+.sp-megamenu-parent .sp-dropdown li.sp-menu-item >a:hover {
+    background: #3d449a;
+    background: #fff;
+    color: #3d449a;
+}
+
+.sp-megamenu-parent >li >a, .sp-megamenu-parent >li >span {
+    font-size: 14px;
+    color: #fff;
+    color: #260659;
+    color: #ffffff;
+    text-transform: None;
+}
+
+.sp-megamenu-parent .sp-dropdown .sp-dropdown-inner {
+    background: #5520a9;
+/*    background: #ffffff;*/
+    box-shadow: 0 3px 5px 0 rgba(0,0,0,0.2);
+    padding: 10px;
+	color: #ffffff;
+	background: -webkit-linear-gradient(#260659, #5520a9, #260659); /* For Safari 5.1 to 6.0 */
+	background: -o-linear-gradient(#260659,#5520a9, #260659); /* For Opera 11.1 to 12.0 */
+	background: -moz-linear-gradient(#260659, #5520a9, #260659); /* For Firefox 3.6 to 15 */
+	background: linear-gradient(#260659, #5520a9, #260659); /* Standard syntax */
+	background: red; /* For browsers that do not support gradients */
+	background: -webkit-linear-gradient(rgba(38,6,89,.7), rgba(85,32,169,.7), rgba(38,6,89,.7)); /* For Safari 5.1 to 6.0 */
+	background: -o-linear-gradient(rgba(38,6,89,.7), rgba(85,32,169,.7), rgba(38,6,89,.7)); /* For Opera 11.1 to 12.0 */
+	background: -moz-linear-gradient(rgba(38,6,89,.7), rgba(85,32,169,.7), rgba(38,6,89,.7)); /* For Firefox 3.6 to 15 */
+	background: linear-gradient(rgba(38,6,89,.7), rgba(85,32,169,.7), rgba(38,6,89,.7)); /* Standard syntax */
+/*    border-color: #2d0101;*/
+}
+
+.sp-megamenu-parent .sp-dropdown li.sp-menu-item >a, .sp-megamenu-parent .sp-dropdown li.sp-menu-item span {
+    color: #fff;
+}
+
+#sp-header {
+/*height:0px;*/
+}
+
+.sherwood
+{
+font-family: 'Fenwick Woodtype';
+}
+
+h1, h2, h3, h4 {
+    font-family: "PT Serif",serif;
+    text-align: center;
+}
+
+body {
+    font-family: "Helvetica Neue",Helvetica,Arial,sans-serif;
+    font-size: 16px;
+    color: #003471;
+    background-color: #fff;
+}
+
+a
+{
+color: #176811;
+color: #fff;
+}
+
+.sppb-carousel-caption {
+    font-family: "Kabel Book", "Koblenz Serial Light";
+    src: url(../fonts/Koblenz-Serial-Light-Regular.ttf);
+/*    color: #176811;*/
+-webkit-text-stroke-width: .5px;
+   -webkit-text-stroke-color: black;
+/*text-shadow: 2px 2px #8a8a8a;*/
+}
+
+.sppb-btn-success {
+    color: #ffffff;
+    background-color: #003471;
+    border-color: #064fa4;
+}
+
+.android_app a {
+color:#fafbb9;
+}
+
+.android_app a:active {
+color:#fb9a4b;
+}
+
+.middle
+{
+    display: flex;
+    -webkit-flex-wrap: wrap;
+    flex-wrap: wrap;
+    -webkit-align-content: center;
+    align-content: center;
+}
+
+.absolute
+{
+position:relative;
+top:50%;
+left:10%;
+width:100%;
+}
+
+.flexbox
+{
+display:flex;
+align-items: center;
+justify-content: center;
+}
+
+h2 span.subheading-category
+{
+text-align:left;
+display:block;
+background: #003471;
+color: #fff;
+padding:5px;
+}
+
+/*Gradient Drop Shadow*/
+.shadow
+{
+	position:relative;
+	margin:; 200px auto 0;
+	width:400px;
+	height:250px;
+	background:linear-gradient(0deg, #000, #262626);	
+}
+
+.shadow.before
+{
+	content:'';
+	position:absolute;
+	top:-2px;
+	left:-2px;
+	background:linear-gradient(45deg, #fb0094, #0000ff, #00ff00, #ffff00, #ff0000, #fb0094, #0000ff, #00ff00, #ffff00, #ff0000);
+	background-size:400%
+	width: calc(100%, +4px);
+	height: calc(100%, +4px);
+	z-index:-1;
+	animation: animate 20% linear infinite;
+}
+
+.shadow:after
+{
+	filter: blur(20px);
+}
+
+@keyframes animate
+{
+	0%
+	{
+		background-position: 0 0;
+	}
+	50%
+	{
+		background-position: 300% 0;
+	}
+	100%
+	{
+		background-position: 0 0;
+	}
+}

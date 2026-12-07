@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Colombo Bakery – Website Rebuild Experiments</title>
+<link rel="icon" href="v1.x/v1.0/templates/shaper_helix3/images/favicon.ico">
+<style>
+  :root { --navy:#04173a; --blue:#003478; --orange:#e8892b; --ink:#1f2a3d; --muted:#5b6678; --line:#e3e7ee; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:"Segoe UI", Roboto, Helvetica, Arial, sans-serif; color:var(--ink); background:#f5f7fa; line-height:1.6; }
+  header { background:var(--navy); color:#fff; border-bottom:3px solid var(--orange); }
+  .wrap { max-width:880px; margin:0 auto; padding:0 20px; }
+  header .wrap { display:flex; align-items:center; gap:20px; padding-top:22px; padding-bottom:22px; }
+  header img { height:64px; background:#fff; border-radius:4px; padding:4px; }
+  header h1 { margin:0; font-size:1.5rem; font-weight:600; }
+  header p { margin:2px 0 0; color:#c7d0e0; font-size:.95rem; }
+  main.wrap { padding-top:36px; padding-bottom:48px; }
+  h2 { color:var(--blue); font-size:1.2rem; margin:0 0 12px; }
+  section { margin-bottom:36px; }
+
+  /* Version series */
+  .series { background:#fff; border:1px solid var(--line); border-radius:10px; margin-bottom:18px; overflow:hidden; }
+  .series-head { display:flex; align-items:baseline; gap:12px; padding:14px 20px; background:#eef2f8; border-bottom:1px solid var(--line); }
+  .series-head h3 { margin:0; font-size:1.15rem; color:var(--navy); }
+  .series-head p { margin:0; color:var(--muted); font-size:.9rem; }
+  .versions { list-style:none; margin:0; padding:0; }
+  .version { display:flex; justify-content:space-between; align-items:center; gap:16px; padding:16px 20px; border-top:1px solid var(--line); }
+  .version:first-child { border-top:0; }
+  .version h4 { margin:0; font-size:1.05rem; }
+  .tag { display:inline-block; font-size:.72rem; font-weight:600; color:#fff; background:var(--blue); border-radius:10px; padding:2px 9px; margin-left:8px; vertical-align:middle; }
+  .tag.latest { background:#2e8b57; }
+  .tag.planned { background:#8a94a6; }
+  .version p { margin:4px 0 0; color:var(--muted); font-size:.93rem; }
+  .version .date { font-size:.8rem; color:#8a94a6; }
+  .btn { flex-shrink:0; background:var(--orange); color:#fff; text-decoration:none; font-weight:600; padding:9px 18px; border-radius:5px; white-space:nowrap; }
+  .btn:hover { background:#cf7420; }
+  .btn.disabled { background:#c9cfd9; pointer-events:none; }
+
+  .notice { background:#fff8ef; border-left:4px solid var(--orange); padding:16px 20px; border-radius:4px; font-size:.93rem; }
+  .notice p { margin:0 0 8px; } .notice p:last-child { margin:0; }
+  a { color:var(--blue); }
+  footer { text-align:center; color:var(--muted); font-size:.85rem; padding:0 0 30px; }
+  @media (max-width:600px) { .version { flex-direction:column; align-items:flex-start; } header .wrap { flex-direction:column; text-align:center; } }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <img src="v1.x/v1.0/images/web_images/Colombo-Bakery-Logo_small2.png" alt="Colombo Bakery logo">
+    <div>
+      <h1>Colombo Bakery – Website Rebuild Experiments</h1>
+      <p>Using AI to rebuild and improve a website, one version at a time</p>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section>
+    <h2>About this project</h2>
+    <p>This is a personal experiment in using AI to rebuild a working website and then improve it. It starts from the public website of
+      <a href="https://www.colombobakery.com/index.php" target="_blank" rel="noopener">Colombo Bakery</a>, a Sri Lankan bakery in Ajman, UAE.</p>
+    <p>Versions are grouped into series. Each <strong>series</strong> (v1.x, v2.x, …) is a different idea or approach, and each
+      <strong>version</strong> inside a series (v1.0, v1.1, …) refines that idea. Every version lives in its own folder, so you can compare them side by side.</p>
+  </section>
+
+  <section>
+    <h2>Versions</h2>
+    <div id="version-list">
+      <!-- Fallback when JavaScript is off -->
+      <noscript><p><a href="v1.x/v1.0/index.html">v1.0 – Baseline clone</a></p></noscript>
+    </div>
+  </section>
+
+  <section>
+    <h2>Disclaimer</h2>
+    <div class="notice">
+      <p>This project is an <strong>experiment with AI</strong> to see whether an existing website can be rebuilt and made better.
+        It is <strong>not</strong> commercial, and it does not claim any copyright or ownership.</p>
+      <p>All brand names, logos, photos and text belong to their respective owners. This project does not collect, share or disclose any private data.
+        Everything here is taken from the public website.</p>
+      <p>If you are the owner and have any concern, please contact me at
+        <a href="mailto:jayasankaanushan199@gmail.com">jayasankaanushan199@gmail.com</a>.
+        All related content and data will be removed on request.</p>
+    </div>
+  </section>
+</main>
+
+<footer>Personal AI experiment · Not affiliated with Colombo Bakery</footer>
+
+<script>
+/*
+  To add a version: create its folder (e.g. v1.x/v1.1/) and add one entry below.
+  path   = folder of the version, relative to this file (must contain index.html)
+  status = "done" or "planned" (planned versions are shown without a link)
+*/
+var SERIES = [
+  {
+    id: "v1.x",
+    title: "v1.x — Original site",
+    about: "Faithful copies of the original site, converted from PHP to static HTML/JS.",
+    versions: [
+      {
+        name: "v1.0", label: "Baseline clone", path: "v1.x/v1.0", status: "done", date: "Dec 2026",
+        about: "A copy of the original site converted from PHP to static HTML/JS. It has all 10 pages (Home, About Us, Menu ×6, Outdoor Catering, Contact Us), with the original images, text and file names."
+      }
+    ]
+  }
+];
+
+(function () {
+  var box = document.getElementById("version-list");
+  function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
+  var html = "";
+  SERIES.forEach(function (s) {
+    var done = s.versions.filter(function (v) { return v.status === "done"; });
+    var latest = done.length ? done[done.length - 1].name : null;
+    html += '<div class="series" id="' + esc(s.id) + '"><div class="series-head"><h3>' + esc(s.title) + '</h3><p>' + esc(s.about) + '</p></div><ul class="versions">';
+    s.versions.slice().reverse().forEach(function (v) {
+      var planned = v.status !== "done";
+      var tags = '<span class="tag' + (planned ? ' planned' : '') + '">' + esc(planned ? "Planned" : v.label) + '</span>' +
+                 (v.name === latest ? '<span class="tag latest">Latest</span>' : '');
+      html += '<li class="version"><div><h4>' + esc(v.name) + tags + '</h4><p>' + esc(v.about) + '</p>' +
+              (v.date ? '<span class="date">' + esc(v.date) + '</span>' : '') + '</div>' +
+              (planned ? '<span class="btn disabled">Coming soon</span>'
+                       : '<a class="btn" href="' + esc(v.path) + '/index.html">Open ' + esc(v.name) + ' →</a>') + '</li>';
+    });
+    html += '</ul></div>';
+  });
+  box.innerHTML = html;
+})();
+</script>
+</body>
+</html>
