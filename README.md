@@ -12,6 +12,7 @@ Versions are grouped into **series**. Each series (`v1.x`, `v2.x`, …) is a dif
 |---|---|---|---|
 | v1.x – Original site | [v1.0](v1.x/v1.0/index.html) | Done | Baseline clone. The original PHP (Joomla) site converted to static HTML/JS, with the same pages, text, photos and file names. |
 | v1.x – Original site | [v1.1](v1.x/v1.1/index.html) | Done | Same look as v1.0, but faster (see below). |
+| v2.x – Modern redesign | [v2.0](v2.x/v2.0/index.html) | Done | A completely new, mobile-friendly website with the same photos, text and details (see below). |
 
 ### v1.1 – What changed for speed
 
@@ -28,6 +29,27 @@ The pages look the same as v1.0. Only how they load has changed.
 | Slider | Set up twice, and the indicator dots threw a JS error and never updated | Set up once, and the dots work |
 
 v1.1 is generated from v1.0 by [tools/build_v1_1.py](tools/build_v1_1.py) (`python tools/build_v1_1.py .`). The script needs [Pillow](https://pypi.org/project/pillow/).
+
+### v2.0 – Modern redesign
+
+A new website built from scratch with plain HTML, CSS and JavaScript, with no Joomla, no PHP and no libraries. The photos, text, menu, phone numbers, opening hours and ordering service are the same as the original. Only the website itself changes.
+
+- **Pages:** Home, About Us, Menu, Outdoor Catering, Contact Us. These are the same page names as before.
+- **One menu page:** the six old menu pages are now one page with category tabs and a search box that accepts English or Sinhala. The old addresses (`menu/koththu.html` and so on) still work and jump to the right category.
+- **Ordering:** every "Order Now" / "Order Online" button opens the same GloriaFood online-ordering service as the original site, so orders go to the bakery.
+- **Live status:** the top bar shows "Open now" or "Closed" in UAE time, and today's opening hours are highlighted.
+- **Mobile-friendly:** collapsible navigation, a two-column menu on phones and a floating Order button.
+- **Fast:** one stylesheet, two small scripts, lazy-loaded images and no jQuery.
+- **Copyright year:** updates automatically.
+
+| File | What it holds |
+|---|---|
+| `assets/js/data.js` | Menu items, categories and opening hours. Edit this file to change the menu |
+| `assets/css/style.css` | All styles (colours are at the top) |
+| `assets/js/main.js` | Open/closed status, mobile menu, menu page, gallery |
+| [tools/build_v2_0.py](tools/build_v2_0.py) | Generates the HTML pages, so the header and footer stay the same on every page |
+
+To change page text, edit `tools/build_v2_0.py` and run `python tools/build_v2_0.py .`.
 
 The root [index.html](index.html) is a landing page that lists every version.
 
@@ -56,8 +78,17 @@ v1.x/
     (same pages and image paths as v1.0)
     assets/css/site.min.css   All stylesheets in one file
     assets/js/site.min.js     All scripts in one file
+v2.x/
+  index.html            Redirects to the version list
+  v2.0/
+    index.html  about-us.html  menu.html  outdoor-catering.html  contact-us.html
+    menu/                Old menu page names, redirecting to menu.html#<category>
+    assets/css/style.css
+    assets/js/data.js  assets/js/main.js
+    assets/img/          Original photos (products/, featured_dishes/, outdoor_catering/)
 tools/
   build_v1_1.py         Builds v1.1 from v1.0
+  build_v2_0.py         Generates the v2.0 HTML pages
 ```
 
 ## Running it
