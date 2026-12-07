@@ -13,6 +13,7 @@ Versions are grouped into **series**. Each series (`v1.x`, `v2.x`, …) is a dif
 | v1.x – Original site | [v1.0](v1.x/v1.0/index.html) | Done | Baseline clone. The original PHP (Joomla) site converted to static HTML/JS, with the same pages, text, photos and file names. |
 | v1.x – Original site | [v1.1](v1.x/v1.1/index.html) | Done | Same look as v1.0, but faster (see below). |
 | v2.x – Modern redesign | [v2.0](v2.x/v2.0/index.html) | Done | A completely new, mobile-friendly website with the same photos, text and details (see below). |
+| v2.x – Modern redesign | [v2.1](v2.x/v2.1/index.html) | Done | An app-style ordering experience modelled on popular UAE food and bakery apps (see below). |
 
 ### v1.1 – What changed for speed
 
@@ -51,6 +52,33 @@ A new website built from scratch with plain HTML, CSS and JavaScript, with no Jo
 
 To change page text, edit `tools/build_v2_0.py` and run `python tools/build_v2_0.py .`.
 
+### v2.1 – App-style ordering
+
+v2.1 takes a completely different approach. It studies why food and bakery apps are popular in the UAE and Ajman, and applies the same techniques using the bakery's real menu and details.
+
+| What makes popular apps work | Example | How v2.1 applies it |
+|---|---|---|
+| Feels like an app: quick to open, easy one-handed use | Talabat, Careem | Bottom tab bar on phones (Home, Menu, Saved, Basket, Visit). Installable on the home screen (PWA) and works offline once opened. Uses system fonts, so nothing extra to download |
+| Search first, then categories | Talabat | A search bar on the home screen (English or Sinhala) and category chips on the menu |
+| Fast add-to-basket | Talabat, Careem | **+ / −** on every item, a sticky "View basket" bar, and a basket badge on the tab bar |
+| Favourites and reorder | Talabat ("reorder your favorites") | ♥ to save items, a **Saved** tab, and an **Order again** row that restores your last basket in one tap |
+| Delivery or pick-up | All delivery apps | A delivery / pick-up switch, with an address or note field |
+| Order on WhatsApp | Common way to order in Ajman | The basket is turned into a ready-to-send WhatsApp message (see below) |
+| Freshness and local area | Diamond Bakeries ("Freshly Baked Everyday, Ajman & Sharjah") | "Freshly baked every day in Ajman" and "Delivery & pick-up: Ajman, Sharjah & Dubai" |
+| Loyalty and rewards | Paul Arabia, Al Mallah | **Not added.** Points need a server and a real rewards scheme from the bakery |
+
+**Checkout options:**
+- **Order online:** opens the bakery's existing GloriaFood ordering, with prices and payment.
+- **Call to order.**
+- **Copy my order:** copies the basket as text to paste into any message.
+- **Send on WhatsApp:** hidden until the bakery confirms a WhatsApp number. To turn it on, set `whatsapp` in `v2.x/v2.1/assets/js/data.js`.
+
+The basket, favourites, last order and language choice are saved on the device (localStorage). Nothing is sent anywhere until the customer chooses a checkout option.
+
+No prices, deals or delivery times are invented, because the original site has none. The bakery confirms them when an order is placed.
+
+Files: `index.html` (all screens), `assets/css/app.css`, `assets/js/app.js`, `assets/js/data.js`, `manifest.webmanifest` and `sw.js` (offline support). Install and offline mode only work when the site is served over http(s), for example on GitHub Pages, not when the file is opened directly.
+
 The root [index.html](index.html) is a landing page that lists every version.
 
 ### Adding a new version
@@ -86,6 +114,11 @@ v2.x/
     assets/css/style.css
     assets/js/data.js  assets/js/main.js
     assets/img/          Original photos (products/, featured_dishes/, outdoor_catering/)
+  v2.1/
+    index.html           App with all screens (Home, Menu, Saved, Basket, Visit)
+    manifest.webmanifest, sw.js   Install on the home screen and offline support
+    assets/css/app.css  assets/js/app.js  assets/js/data.js
+    assets/img/          Original photos and app icons
 tools/
   build_v1_1.py         Builds v1.1 from v1.0
   build_v2_0.py         Generates the v2.0 HTML pages
