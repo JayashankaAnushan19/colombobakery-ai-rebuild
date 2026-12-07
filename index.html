@@ -98,11 +98,15 @@ var SERIES = [
   {
     id: "v1.x",
     title: "v1.x — Original site",
-    about: "Faithful copies of the original site, converted from PHP to static HTML/JS.",
+    about: "The original site as static HTML/JS: first copied as-is, then improved without changing its look.",
     versions: [
       {
         name: "v1.0", label: "Baseline clone", path: "v1.x/v1.0", status: "done", date: "Dec 2026",
         about: "A copy of the original site converted from PHP to static HTML/JS. It has all 10 pages (Home, About Us, Menu ×6, Outdoor Catering, Contact Us), with the original images, text and file names."
+      },
+      {
+        name: "v1.1", label: "Faster", path: "v1.x/v1.1", status: "done", date: "Dec 2026",
+        about: "Same pages and same look as v1.0, but faster. The page now shows straight away instead of waiting behind a loading screen. About 25 CSS/JS files per page became 2 shared files that the browser caches, images are about 20% smaller and load lazily, unused scripts such as reCAPTCHA are gone, and a slider bug from the original site is fixed."
       }
     ]
   }
