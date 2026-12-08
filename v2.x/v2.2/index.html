@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Chat with Colombo Bakery – Order Sri Lankan bakery food in Ajman</title>
+<meta name="description" content="Lokka's Colombo Bakery, Ajman for Authentic Sri Lankan food and snacks. Chat to see the menu, opening hours and location, and build your order.">
+<meta name="theme-color" content="#003471">
+<link rel="icon" href="../v2.0/assets/favicon.ico">
+<link rel="stylesheet" href="assets/css/chat.css">
+</head>
+<body>
+<div class="app">
+
+  <!-- Bakery profile (side panel on desktop, top bar on phones) -->
+  <aside class="profile" aria-label="About Colombo Bakery">
+    <div class="profile-head">
+      <img class="avatar" src="../v2.0/assets/img/Colombo-Bakery-Logo_small2.png" alt="Colombo Bakery" width="246" height="124">
+      <div>
+        <h1>Colombo Bakery</h1>
+        <p class="status" data-status><i></i><span class="status-text">Checking hours…</span></p>
+      </div>
+      <button class="icon-btn info-toggle" type="button" data-info-toggle aria-expanded="false" aria-controls="profile-more" title="Bakery info">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg>
+      </button>
+    </div>
+    <div class="profile-more" id="profile-more">
+      <img class="cover" src="../v2.0/assets/img/colombo_bakery_photo.jpg" alt="The Colombo Bakery shop front in Ajman" width="1082" height="726" loading="lazy">
+      <p class="tagline">Specialist in Sri Lankan bakery products · Since 2000 in Ajman</p>
+      <ul class="facts">
+        <li><b>Address</b>Shop #1,2,3, Ajman Industrial Area 1, Ajman, United Arab Emirates.</li>
+        <li><b>Hotline</b><a href="tel:+971503864249">050 386 4249</a> · <a href="tel:+97167439186">+971 6 743 9186</a></li>
+        <li><b>Hours</b>Sat – Wed 11:00 AM – 10:00 PM<br>Thu &amp; Fri 11:00 AM – 11:00 PM</li>
+        <li><b>Delivery</b>Ajman, Sharjah &amp; Dubai</li>
+      </ul>
+      <div class="profile-actions">
+        <a class="pbtn" href="tel:+971503864249">Call</a>
+        <a class="pbtn" data-map target="_blank" rel="noopener">Map</a>
+        <a class="pbtn" data-facebook target="_blank" rel="noopener">Facebook</a>
+      </div>
+      <p class="fine">© 2018 – <span data-year>2026</span> Colombo Bakery, Ajman, UAE. All Rights Reserved.<br>
+        Experimental AI rebuild, not the official site · <a href="../../index.html">All versions</a></p>
+    </div>
+  </aside>
+
+  <!-- Chat -->
+  <main class="chat" aria-label="Chat with Colombo Bakery">
+    <div class="thread" data-thread role="log" aria-live="polite" aria-relevant="additions"></div>
+    <div class="composer">
+      <div class="quick" data-quick></div>
+      <form class="inputbar" data-form autocomplete="off">
+        <label class="sr-only" for="msg">Type a message</label>
+        <input id="msg" data-input placeholder="Type e.g. “fish bun”, “කොත්තු”, “are you open?”" enterkeyhint="send">
+        <button class="send" type="submit" aria-label="Send"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4z"/></svg></button>
+      </form>
+    </div>
+  </main>
+</div>
+
+<dialog class="viewer" data-viewer><button type="button" data-viewer-close aria-label="Close">×</button><img src="" alt=""></dialog>
+
+<script src="assets/js/data.js"></script>
+<script src="assets/js/chat.js"></script>
+<script src="https://www.fbgcdn.com/embedder/js/ewm2.js" async></script>
+</body>
+</html>

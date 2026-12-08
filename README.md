@@ -14,6 +14,7 @@ Versions are grouped into **series**. Each series (`v1.x`, `v2.x`, …) is a dif
 | v1.x – Original site | [v1.1](v1.x/v1.1/index.html) | Done | Same look as v1.0, but faster (see below). |
 | v2.x – Modern redesign | [v2.0](v2.x/v2.0/index.html) | Done | A completely new, mobile-friendly website with the same photos, text and details (see below). |
 | v2.x – Modern redesign | [v2.1](v2.x/v2.1/index.html) | Done | An app-style ordering experience modelled on popular UAE food and bakery apps (see below). |
+| v2.x – Modern redesign | [v2.2](v2.x/v2.2/index.html) | Done (not fully tested yet) | Chat to order: the whole site is a chat with the bakery (see below). |
 
 ### v1.1 – What changed for speed
 
@@ -79,6 +80,18 @@ No prices, deals or delivery times are invented, because the original site has n
 
 Files: `index.html` (all screens), `assets/css/app.css`, `assets/js/app.js`, `assets/js/data.js`, `manifest.webmanifest` and `sw.js` (offline support). Install and offline mode only work when the site is served over http(s), for example on GitHub Pages, not when the file is opened directly.
 
+### v2.2 – Chat to order
+
+In Ajman many people order food on WhatsApp, so v2.2 turns the whole website into a chat with the bakery.
+
+- **Ask by tapping or typing:** customers tap quick replies (Menu, Basket, Are you open?, Location, Catering, Call us, Photos, About us) or type freely, e.g. "fish bun", "කොත්තු", "are you open?", "where are you", "catering", "how much".
+- **Replies:** the bakery replies with photo cards (with **+ Add**), opening hours with today highlighted, the shop photo with a Google Maps button, catering details, and the team and history.
+- **Ordering:** add items in the chat, choose Delivery or Pick-up, type an address or note (or Skip), then send the order using the bakery's online ordering, a phone call, copying it, or WhatsApp. WhatsApp appears once `whatsapp` is set in `assets/js/data.js`.
+- **How it works:** simple keyword matching runs on the page, with no AI and no server. Every answer uses details from the original site, and no prices are invented.
+- **Photos:** v2.2 uses the photos in `v2.x/v2.0/assets/img` (the same files) instead of keeping its own copy.
+
+Files: `index.html`, `assets/css/chat.css`, `assets/js/chat.js` (replies and keyword matching), `assets/js/data.js`.
+
 The root [index.html](index.html) is a landing page that lists every version.
 
 ### Adding a new version
@@ -119,6 +132,10 @@ v2.x/
     manifest.webmanifest, sw.js   Install on the home screen and offline support
     assets/css/app.css  assets/js/app.js  assets/js/data.js
     assets/img/          Original photos and app icons
+  v2.2/
+    index.html           Chat page (bakery profile + conversation)
+    assets/css/chat.css  assets/js/chat.js  assets/js/data.js
+                         Photos come from ../v2.0/assets/img, so keep v2.0 in place
 tools/
   build_v1_1.py         Builds v1.1 from v1.0
   build_v2_0.py         Generates the v2.0 HTML pages
